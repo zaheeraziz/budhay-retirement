@@ -221,20 +221,22 @@ main {
 .cards,
 .topic-grid,
 .compare,
-.pros-cons {
+.pros-cons,
+.checklist-grid {
   display: grid;
   gap: 16px;
 }
 
 .map {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 
 .map article,
 .cards article,
 .topic-grid article,
 .compare article,
-.pros-cons article {
+.pros-cons article,
+.checklist-grid article {
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--panel);
@@ -377,6 +379,16 @@ li + li {
   padding: 20px;
 }
 
+.checklist-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.checklist-grid article {
+  min-height: 280px;
+  padding: 22px;
+  border-top: 6px solid var(--forest-2);
+}
+
 .sources {
   border-top: 1px solid var(--line);
 }
@@ -422,6 +434,7 @@ code {
   .topic-grid,
   .compare,
   .pros-cons,
+  .checklist-grid,
   .split,
   .footer {
     grid-template-columns: 1fr;

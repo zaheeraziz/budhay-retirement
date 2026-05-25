@@ -29,4 +29,4 @@ Then visit `http://localhost:8080`.
 
 ## Source Review
 
-Public facts were reviewed on May 24, 2026. The page prioritizes official U.S. government sources such as SSA, IRS, Medicare.gov, NPS, ACL, CFPB, and USA.gov.
+Public facts were reviewed on May 25, 2026. The page prioritizes official U.S. government sources such as SSA, IRS, Medicare.gov, NPS, ACL, CFPB, and USA.gov.
