@@ -13,7 +13,10 @@
   </head>
   <body>
     <header class="hero">
-      <img class="hero__image" src="assets/retirement-hero.png" alt="Older couple reviewing retirement paperwork at a kitchen table">
+      <picture>
+        <source media="(max-width: 560px)" srcset="assets/retirement-hero-mobile.png">
+        <img class="hero__image" src="assets/retirement-hero.png" alt="Older couple reviewing retirement paperwork at a kitchen table">
+      </picture>
       <div class="hero__shade"></div>
       <nav class="topbar" aria-label="Primary navigation">
         <a href="#ages">Ages</a>
